@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "clojure",
-      "source": "./plugins/clojure",
+      "source": "./",
       "description": "Clojure style guide skill — formatting, naming, idiomatic patterns, namespace organization, functions, macros, documentation, and testing conventions."
     }
   ]
